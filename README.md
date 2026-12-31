@@ -156,7 +156,7 @@ Welcome To Jenkinsfiles
 
 ### Application Output on Target Server
 
-![Application Output](Screenshot 2026-12-31 131653.png)
+![Application Output](https://github.com/onkarthakre924-bit/target-server-pipeline/blob/7c479b74637d02edc02454f882183037d60e28d9/Screenshot%202026-12-31%20131653.png)
 
 
 ## 8. Steps to Run the Project
