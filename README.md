@@ -150,8 +150,7 @@ Welcome To Jenkinsfiles
 
 ### Jenkins Dashboard
 
-![Jenkins Dashboard](<img width="1920" height="1080" alt="Screenshot 2026-12-31 132542" src="https://github.com/user-attachments/assets/dec73b55-c8fb-46e0-8df1-6d1a45985965" />
-)
+![Jenkins Dashboard](https://github.com/onkarthakre924-bit/target-server-pipeline/blob/d98509008900d6a101b94f4227f79e97195d3542/Screenshot%202026-12-31%20132542.png)
 
 
 ### Application Output on Target Server
