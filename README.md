@@ -150,12 +150,13 @@ Welcome To Jenkinsfiles
 
 ### Jenkins Dashboard
 
-![Jenkins Dashboard](C:\Users\onkar thakre\OneDrive\Pictures\Screenshots\Screenshot 2026-12-31 132542.png)
+[Jenkins Dashboard](screenshots/Screenshot%202026-12-31%20132542.png)
 
 
 ### Application Output on Target Server
 
-![Application Output]("C:\Users\onkar thakre\OneDrive\Pictures\Screenshots\Screenshot 2026-12-31 131653.png")
+[Application Output](screenshots/Screenshot%202026-12-31%20131653.png)
+
 
 ## 8. Steps to Run the Project
 
