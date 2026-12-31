@@ -156,8 +156,7 @@ Welcome To Jenkinsfiles
 
 ### Application Output on Target Server
 
-![Application Output](<img width="1920" height="1080" alt="Screenshot 2026-12-31 131653" src="https://github.com/user-attachments/assets/0624e665-773c-4ab7-bf42-0ed4a37534a3" />
-)
+![Application Output](Screenshot 2026-12-31 131653.png)
 
 
 ## 8. Steps to Run the Project
