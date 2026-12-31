@@ -150,12 +150,14 @@ Welcome To Jenkinsfiles
 
 ### Jenkins Dashboard
 
-[Jenkins Dashboard](screenshots/Screenshot%202026-12-31%20132542.png)
+[Jenkins Dashboard](<img width="1920" height="1080" alt="Screenshot 2026-12-31 132542" src="https://github.com/user-attachments/assets/dec73b55-c8fb-46e0-8df1-6d1a45985965" />
+)
 
 
 ### Application Output on Target Server
 
-[Application Output](screenshots/Screenshot%202026-12-31%20131653.png)
+[Application Output](<img width="1920" height="1080" alt="Screenshot 2026-12-31 131653" src="https://github.com/user-attachments/assets/0624e665-773c-4ab7-bf42-0ed4a37534a3" />
+)
 
 
 ## 8. Steps to Run the Project
